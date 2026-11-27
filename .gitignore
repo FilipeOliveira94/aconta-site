@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+.wrangler/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+# never commit exports of the waitlist or interview notes
+*.csv
+*.xlsx
